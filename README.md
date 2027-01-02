@@ -15,7 +15,7 @@ The script monitors logs, analyzes attack attempts, and reports them automatical
 ✅ Support for **Cowrie**, **Dionaea**, and **Honeytrap** honeypots (more planned).  
 ✅ Reporting mechanism with a minimum **20-minute cooldown**, preventing multiple reports of the same IP address.  
 ✅ Automatic assignment of abuse categories based on the detected attack type.  
-✅ Full support for bulk reporting when API limits are reached.  
+✅ Automatic pause when the daily report limit is reached, until the limit resets.  
 ✅ Protection mechanisms against buffer overflow and data loss.  
 ✅ Automatic retry of failed API requests.  
 ✅ Full support for **IPv4** and **IPv6** addresses.  
@@ -51,7 +51,7 @@ Do you have any issues, questions, or just want to receive notifications about i
 * **Access to T-Pot logs** (default location: `~/tpotce/data/`)
 
 > [!NOTE]
-> If the daily API limit is reached, the script automatically switches to buffering mode and sends a bulk report the next day.
+> If the daily API limit is reached, the script pauses reporting until the limit resets.
 
 
 ## 🚀 Installation and Configuration
@@ -116,8 +116,7 @@ IP_REPORT_COOLDOWN: 6 * 60 * 60 * 1000 // Time between reports for the same IP (
 ```
 
 > [!IMPORTANT]
-> If the daily reporting limit is reached, the script automatically switches to buffering mode,
-> collects new IP addresses, and submits them in bulk the next day in compliance with SniffCat API limits.
+> SniffCat has no bulk report API. Attacks detected while reporting is paused are not reported later.
 
 #### 📝 IP History (Optional)
 ```js
@@ -164,6 +163,7 @@ pm2 start
 **Add to system startup:**
 ```bash
 eval "$(pm2 startup | grep sudo)"
+pm2 save
 ```
 
 **Useful PM2 Commands:**
