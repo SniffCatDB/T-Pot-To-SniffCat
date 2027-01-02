@@ -23,7 +23,6 @@ The script monitors logs, analyzes attack attempts, and reports them automatical
 ✅ Maintain a `whitelist.txt` file with IPs that should never be reported (e.g., your home IP when running on a VPS).  
 ✅ Optional **Discord** notifications with attack alerts and daily statistics.  
 ✅ Optional logging of IP activity history to files.  
-✅ Automatic project updates via **Git** using a **cron** schedule.  
 ✅ Periodic public IP address checks to prevent self-reporting.  
 ✅ Automatic detection of new repository versions with update notifications.  
 ✅ Ready-to-use production configuration for **PM2**.
