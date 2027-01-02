@@ -1,7 +1,7 @@
 # T-Pot to SniffCat
 [![Version](https://img.shields.io/github/package-json/v/SniffCatDB/T-Pot-To-SniffCat?label=version)](https://github.com/SniffCatDB/T-Pot-To-SniffCat)
 [![License: GPL v3](https://img.shields.io/github/license/SniffCatDB/T-Pot-To-SniffCat)](https://www.gnu.org/licenses/gpl-3.0)
-[![Node.js](https://img.shields.io/badge/node-%3E%3D20.19.0-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D22.13.0-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Last Commit](https://img.shields.io/github/last-commit/SniffCatDB/T-Pot-To-SniffCat?label=last%20commit)](https://github.com/SniffCatDB/T-Pot-To-SniffCat/commits)
 [![Stars](https://img.shields.io/github/stars/SniffCatDB/T-Pot-To-SniffCat)](https://github.com/SniffCatDB/T-Pot-To-SniffCat/stargazers)
 
@@ -43,7 +43,7 @@ Do you have any issues, questions, or just want to receive notifications about i
 
 
 ## 📦 System Requirements
-* **[Node.js](https://gist.github.com/sefinek/fb50041a5f456321d58104bbf3f6e649)** version **20.x or newer** (check with: `node -v`)
+* **[Node.js](https://gist.github.com/sefinek/fb50041a5f456321d58104bbf3f6e649)** version **22.13 or newer** (check with: `node -v`)
 * **npm** version **10.x or newer** (check with: `npm -v`)
 * **[Git](https://gist.github.com/sefinek/1de50073ffbbae82fc901506304f0ada)** (latest version recommended)
 * **T-Pot** (installed and properly working honeypot)
